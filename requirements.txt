@@ -1,2 +1,2 @@
 -e .[dev]
-cloakbrowser>=0.3.28,<0.4
+cloakbrowser>=0.3.28,<0.6
