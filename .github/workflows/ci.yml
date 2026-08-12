@@ -79,7 +79,7 @@ jobs:
 
       - name: Set up Haskell toolchain for formula tests
         id: setup-haskell
-        uses: haskell-actions/setup@v2.11.0
+        uses: haskell-actions/setup@v2.12.0
         with:
           ghc-version: "9.8.4"
           cabal-version: "latest"
@@ -206,7 +206,7 @@ jobs:
 
       - name: Set up Haskell toolchain for bundled texmath
         id: setup-haskell
-        uses: haskell-actions/setup@v2.11.0
+        uses: haskell-actions/setup@v2.12.0
         with:
           ghc-version: "9.8.4"
           cabal-version: "latest"
@@ -288,7 +288,7 @@ jobs:
 
       - name: Set up Haskell toolchain for bundled texmath
         id: setup-haskell
-        uses: haskell-actions/setup@v2.11.0
+        uses: haskell-actions/setup@v2.12.0
         with:
           ghc-version: "9.8.4"
           cabal-version: "latest"
@@ -438,7 +438,7 @@ jobs:
 
       - name: Set up Haskell toolchain for bundled texmath
         id: setup-haskell
-        uses: haskell-actions/setup@v2.11.0
+        uses: haskell-actions/setup@v2.12.0
         with:
           ghc-version: "9.8.4"
           cabal-version: "latest"
@@ -732,7 +732,7 @@ jobs:
 
       - name: Set up Haskell toolchain for formula tests
         id: setup-haskell
-        uses: haskell-actions/setup@v2.11.0
+        uses: haskell-actions/setup@v2.12.0
         with:
           ghc-version: "9.8.4"
           cabal-version: "latest"
